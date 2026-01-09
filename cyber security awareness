@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Security Alert</title>
+    <style>
+        body {
+            background-color: black;
+            color: red;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 15%;
+        }
+        h1 {
+            font-size: 48px;
+            animation: blink 1s infinite;
+        }
+        p {
+            color: white;
+            font-size: 20px;
+            margin-top: 20px;
+        }
+        .demo {
+            margin-top: 40px;
+            color: #00ffcc;
+            font-size: 16px;
+        }
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>⚠️ YOU HAVE BEEN HACKED ⚠️</h1>
+
+    <p>Your system activity has been compromised.<br>
+    Immediate action is required.</p>
+
+    <div class="demo">
+        ⚠️ DEMO ONLY ⚠️<br>
+        This is a local cybersecurity awareness demonstration.<br>
+        No data has been accessed or harmed.
+    </div>
+
+</body>
+</html>
